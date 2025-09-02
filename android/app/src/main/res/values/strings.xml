@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">lets_study</string>
-    <string name="title_activity_main">lets_study</string>
+    <string name="app_name">StudyHub</string>
+    <string name="title_activity_main">StudyHub</string>
     <string name="package_name">com.letsStudy.app</string>
     <string name="custom_url_scheme">com.letsStudy.app</string>
 </resources>

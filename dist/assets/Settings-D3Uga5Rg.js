@@ -1,0 +1,1 @@
+import{j as e}from"./index-Ca9ls-rQ.js";function i(){return e.jsx("div",{className:"settings",children:e.jsxs("ul",{className:"themes",children:[e.jsx("li",{children:"Default Theme"}),e.jsx("li",{children:"Theme 1"}),e.jsx("li",{children:"Theme 2"}),e.jsx("li",{children:"Theme 3"})]})})}export{i as default};
